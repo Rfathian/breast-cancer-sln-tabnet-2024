@@ -10,6 +10,8 @@
 
 **Shahriarirad R, Meshkati Yazd SM, Fathian R, Fallahi M, Ghadiani Z, Nafissi N.** *Scientific Reports* 2024;14:1351. [doi:10.1038/s41598-024-51244-y](https://doi.org/10.1038/s41598-024-51244-y) · [PubMed 38228684](https://pubmed.ncbi.nlm.nih.gov/38228684/) · [PMC10791698](https://pmc.ncbi.nlm.nih.gov/articles/PMC10791698/) · open access (CC BY 4.0)
 
+**All project pages by Ramin Fathian:** [rfathian.github.io](https://rfathian.github.io/)
+
 Project page maintained by **Ramin Fathian** (University of Alberta), who co-designed the study and developed the models. This repository is a results page for the paper: a summary, the reported numbers and figures. **It contains no patient data and no code.**
 
 → Follow-up study (2026), same cohort re-analysed with tabular foundation models: [Rfathian/sln-tabular-foundation-models](https://github.com/Rfathian/sln-tabular-foundation-models)
