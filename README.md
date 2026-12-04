@@ -1,4 +1,4 @@
-# Prediction of sentinel lymph node metastasis in breast cancer from preoperative features with TabNet
+# Prediction of sentinel lymph node metastasis in breast cancer patients based on preoperative features: a deep machine learning approach
 
 <p align="center"><img src="figures/banner.png" width="900" alt="Project banner"></p>
 
@@ -12,7 +12,7 @@
 
 **All project pages by Ramin Fathian:** [rfathian.github.io](https://rfathian.github.io/)
 
-Project page maintained by **Ramin Fathian** (University of Alberta), who co-designed the study and developed the models. This repository is a results page for the paper: a summary, the reported numbers and figures. **It contains no patient data and no code.**
+Project page maintained by **Ramin Fathian** (University of Alberta). This repository is a results page for the paper: a summary, the reported numbers and figures. **It contains no patient data and no code.**
 
 → Follow-up study (2026), same cohort re-analysed with tabular foundation models: [Rfathian/sln-tabular-foundation-models](https://github.com/Rfathian/sln-tabular-foundation-models)
 
@@ -76,7 +76,7 @@ The dataset is available from the corresponding author of the paper on reasonabl
 ```bibtex
 @article{Shahriarirad2024SLN,
   author  = {Shahriarirad, Reza and Meshkati Yazd, Seyed Mostafa and Fathian, Ramin and Fallahi, Mohammadmehdi and Ghadiani, Zahra and Nafissi, Nahid},
-  title   = {Prediction of sentinel lymph node metastasis in breast cancer patients based on preoperative features: a deep learning approach},
+  title   = {Prediction of sentinel lymph node metastasis in breast cancer patients based on preoperative features: a deep machine learning approach},
   journal = {Scientific Reports},
   year    = {2024},
   volume  = {14},
